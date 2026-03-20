@@ -1,0 +1,6 @@
+@BookMockApi_HostAddress = http://localhost:5059
+
+GET {{BookMockApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
